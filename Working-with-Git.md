@@ -3,7 +3,7 @@ To view and make changes to your own copy of the repository, [fork the repo](htt
 
 ### Clone your fork
 
-Open your terminal and navigate to the directory you want to put the repository directory in. Then [clone your fork]:(https://help.github.com/articles/fork-a-repo#step-2-clone-your-fork)
+Open your terminal and navigate to the directory you want to put the repository directory in. Then [clone your fork](https://help.github.com/articles/fork-a-repo#step-2-clone-your-fork):
 ```
 $ git clone https://github.com/YOUR-USERNAME/arcgis-runtime-samples-java.git
 ```
