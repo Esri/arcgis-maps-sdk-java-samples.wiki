@@ -10,4 +10,4 @@ For an app registered and hosted on ArcGIS.com, use `http://www.arcgis.com/` as 
 Once registered, select the Authentication tab to get your **Client ID**.
 
 ### Redirect URL
-In the Authentication tab, go to the Redirect URIs section to add a redirect URI of your choice.
+In the Authentication tab, go to the Redirect URIs section and add `urn:ietf:wg:oauth:2.0:oob`.
