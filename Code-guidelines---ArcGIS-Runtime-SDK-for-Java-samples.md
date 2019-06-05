@@ -37,5 +37,6 @@ Screenshots should be in .png format, with dimensions of 800x400 px.
 
 ## READMEs
 
-Readme files should be written in HTML. This is to allow the sample viewer to parse and display the readmes.
+* Readme files should be written in HTML. This is to allow the sample viewer to parse and display the readmes.
 
+* Second-order lists in the readmes should be formatted as unordered lists `<ul>`, as there is an [issue with displaying nested ordered lists](https://github.com/Esri/arcgis-runtime-samples-java/pull/303)
