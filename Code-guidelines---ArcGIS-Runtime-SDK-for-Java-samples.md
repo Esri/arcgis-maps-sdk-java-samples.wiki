@@ -1,4 +1,3 @@
-The Java samples follow the [Runtime code guidelines](https://devtopia.esri.com/runtime/java-common-api/wiki/Java-and-Android-code-guidelines), which elaborate on class structure, imports, variable naming, annotations, etc.
 This guide provides additional sample-specific guidelines for contributing to the samples repository.
 
 ## Variables and arguments
